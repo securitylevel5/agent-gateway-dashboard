@@ -13,5 +13,6 @@
   "dependencies": {
     "pg": "^8.23.1",
     "ws": "^8.23.3"
-  }
+  },
+  "packageManager": "pnpm@12.29.0"
 }

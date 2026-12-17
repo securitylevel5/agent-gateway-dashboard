@@ -1,7 +1,8 @@
 FROM node:24-alpine
 WORKDIR /app
-COPY package.json package-lock.json ./
-RUN npm ci --omit=dev
+RUN corepack enable
+COPY package.json pnpm-lock.yaml ./
+RUN pnpm install --frozen-lockfile --prod
 COPY . .
 EXPOSE 3000
 CMD ["node", "server.js"]
